@@ -5,7 +5,7 @@ Create voice commands for VR experiences with Watson services
 
 # Short Description
 
-In this developer journey we will create a Virtual Reality game based on Watson's Speech-to-Text and Watson's Conversation services.
+In this developer journey we will create a Virtual Reality game based on Watson's Speech-to-Text and Watson's Conversation services. The player will issue voice commands, Watson services will convert to text and then pull out the intents and entities, and the application will respond by changing virtual reality.
 
 # Offering Type
 
@@ -13,7 +13,7 @@ Cognitive
 
 # Introduction
 
-Two sentence introduction
+The powerful immersive experiences of virtual reality can take a user to another world. The means of affecting that world, however, can be a distraction from that experience. We don't normally interact with reality using hand held controllers, so why should we work within virtual reality that way? In fact, much of getting what we want involves using our voice. We ask for things, talk, issue requests and commands, and people and things respond. With IBM Watson services and the Watson unity SDK, we can create these natural feeling interactions in a virtual reality application. The intuitive interactions of voice commands can be easily implemented for a seamless experience, and we will show you how to do that in this journey.
 
 # Author
 
